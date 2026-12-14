@@ -10,11 +10,13 @@
 ---
 ## Download Guardian
 
-Scan the QR code below to download the Android app.
+Click Download Guardian or Scan the QR code below to download the Android app.
+
+[Download Guardian APK](https://github.com/zaim090606-ai/Guardian-FINAL/releases/download/v1.0.0/app-release.apk)
 
 <img src="guardian-qr.png" alt="Guardian APK Download QR Code" width="500">
 
-[Download Guardian APK](https://github.com/zaim090606-ai/Guardian-FINAL/releases/download/v1.0.0/app-release.apk)
+
 
 ---
 ## 📱 Features

@@ -24,7 +24,7 @@ Click Download Guardian or Scan the QR code below to download the Android app.
 Want to understand how Guardian works?
 Visit our interactive project website for a clear and easy-to-understand explanation of Guardian, its features, working mechanism, AI integrations, and emergency response system.
 
-👉 [Explore Guardian – Project Website](https://iqooguardian.vercel.app)
+👉 [Explore Guardian – Project Website](https://iqoo-guardian-website.vercel.app)
 
 The website provides a clear explanation of the application, its features, working mechanism, and how different components work together.
 

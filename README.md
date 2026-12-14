@@ -12,7 +12,7 @@
 
 Click Download Guardian or Scan the QR code below to download the Android app.
 
-[Download Guardian APK]([https://github.com/callmesomeone000/IQOO-Guardian/releases/download/v1.0.0/app-arm64-v8a-release.apk])
+[Download Guardian APK](([https://github.com/callmesomeone000/IQOO-Guardian/releases/download/v1.0.0/app-arm64-v8a-release.apk]))
 
 <img src="guardian-qr.png" alt="Guardian APK Download QR Code" width="500">
 

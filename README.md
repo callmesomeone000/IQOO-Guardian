@@ -32,74 +32,83 @@ The website provides a clear explanation of the application, its features, worki
 ## 🚀 Getting Started
 
 ### Prerequisites
-- **Flutter SDK**: 3.0.0 or higher
-- **Dart SDK**: Compatible with Flutter 3.0+
-- **Android Studio** or **Xcode** for mobile development
-- **Firebase Project**: Set up a Firebase project for authentication and database
-- **Google Cloud Project**: For Gemini API access
+
+- **Flutter SDK** with Dart SDK 3.0.0 or compatible.
+- **Android Studio** with Android SDK and platform tools.
+- **Git** installed on your system.
+- A **Firebase project** for backend services.
+- A **Google Gemini API key** for AI-powered features.
 
 ### Installation
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/zaim090606-ai/Guardian-FINAL.git
-   cd Easy_help
-   ```
+**1. Clone the repository:**
 
-2. **Get Flutter dependencies:**
-   ```bash
-   flutter pub get
-   ```
+```bash
+git clone https://github.com/callmesomeone000/IQOO-Guardian.git
+cd IQOO-Guardian
+```
 
-3. **Configure Firebase:**
-   - Download your `google-services.json` (Android) and `GoogleService-Info.plist` (iOS) from Firebase Console
-   - Place Android config in: `android/app/google-services.json`
-   - Place iOS config in: `ios/Runner/GoogleService-Info.plist`
-   - Update `lib/firebase_options.dart` with your Firebase configuration
+**2. Install dependencies:**
 
-4. **Configure Gemini API:**
-   - Set up your Google Cloud API key
-   - Add it to your environment configuration or secure storage
+```bash
+flutter pub get
+```
 
-5. **Install platform-specific dependencies:**
+**3. Firebase Configuration:**
 
-   **Android:**
-   ```bash
-   cd android
-   ./gradlew build
-   cd ..
-   ```
+The repository includes `lib/firebase_options.dart` with the project's Firebase configuration.
 
-   **iOS:**
-   ```bash
-   cd ios
-   pod install
-   cd ..
-   ```
+If configuring your own Firebase project:
+
+- Configure your Android/iOS application in the Firebase Console.
+- Add `google-services.json` to `android/app/`.
+- Add `GoogleService-Info.plist` to `ios/Runner/`.
+- Generate or update Firebase options using the FlutterFire CLI.
+
+**4. Gemini API Configuration:**
+
+Guardian uses Google's Gemini API for AI-powered emergency understanding.
+
+- Obtain an API key from [Google AI Studio](https://aistudio.google.com/).
+- Configure the key in the location expected by the project's AI service implementation.
+- Keep private API keys secure and do not commit them to the repository.
 
 ### Running the Application
 
+Connect an Android device with USB debugging enabled or start an Android emulator.
+
 **Development Mode:**
+
 ```bash
 flutter run
 ```
 
-**Release Build:**
+**Release Mode:**
+
 ```bash
 flutter run --release
 ```
 
-**Build APK (Android):**
+**Build Android APK:**
+
 ```bash
-flutter build apk
+flutter build apk --release
 ```
 
-**Build iOS IPA:**
+The generated APK will be available at:
+
+```text
+build/app/outputs/flutter-apk/app-release.apk
+```
+
+**Build for iOS (requires macOS and Xcode):**
+
 ```bash
 flutter build ios
 ```
 
-**Build Web:**
+**Build for Web:**
+
 ```bash
 flutter build web
 ```
@@ -108,31 +117,33 @@ flutter build web
 
 ## 📂 Project Structure
 
-```
-Easy_help/
-├── lib/
+```text
+IQOO-Guardian/
+├── android/                   # Android native project
+├── ios/                       # iOS native project
+├── web/                       # Web platform configuration
+├── windows/                   # Windows platform configuration
+├── macos/                     # macOS platform configuration
+├── linux/                     # Linux platform configuration
+│
+├── lib/                       # Main Flutter application source
 │   ├── main.dart              # Application entry point
 │   ├── firebase_options.dart  # Firebase configuration
 │   ├── navbar/                # Navigation components
-│   ├── screens/               # UI screens
-│   └── services/              # Business logic & services
-├── assets/
-│   └── models/                # ML models
-│       ├── yamnet.tflite      # Sound detection model
-│       ├── yamnet_labels.txt  # Sound labels
-│       └── ggml-tiny.bin      # Whisper speech model
-├── android/                   # Android native code
-├── ios/                       # iOS native code
-├── web/                       # Web platform code
-├── windows/                   # Windows platform code
-├── macos/                     # macOS platform code
-├── linux/                     # Linux platform code
+│   ├── screens/               # Application UI screens
+│   └── services/              # Application logic and services
+│
+├── docs/                      # Project documentation
+├── gradle/
+│   └── wrapper/               # Gradle wrapper files
 ├── test/                      # Unit and widget tests
-└── pubspec.yaml               # Flutter dependencies
+│
+├── firebase.json              # Firebase configuration
+├── pubspec.yaml               # Flutter dependencies and assets
+├── pubspec.lock               # Locked dependency versions
+├── analysis_options.yaml      # Dart analysis configuration
+└── README.md                  # Project documentation
 ```
-
----
-
 ## 🔒 Security & Privacy
 
 - **End-to-End Encryption**: Sensitive communications are encrypted

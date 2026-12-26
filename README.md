@@ -29,92 +29,6 @@ Visit our interactive project website for a clear and easy-to-understand explana
 The website provides a clear explanation of the application, its features, working mechanism, and how different components work together.
 
 ---
-
-## 📱 Features
-
-### 🚨 Emergency Response
-- **One-Tap Emergency Alert**: Instantly notify emergency contacts with real-time location
-- **Automated Emergency Contacts**: Pre-configured trusted contacts for rapid response
-- **Location Sharing**: Share live GPS coordinates with emergency services and trusted contacts
-- **Emergency Call Integration**: Direct integration with emergency services
-
-### 📍 Location & Mapping
-- **Real-Time GPS Tracking**: Continuous location tracking with high accuracy
-- **Google Maps Integration**: Interactive map visualization for location-based services
-- **Geofencing**: Define safe zones and receive alerts when entering/leaving boundaries
-- **Offline Maps Support**: Access maps even without internet connectivity
-
-### 🤖 AI & Smart Features
-- **Gemini AI Integration**: Leverages Google's Generative AI for intelligent analysis and recommendations
-- **Voice Commands**: Hands-free operation using speech-to-text technology
-- **Sound Detection**: YAMNet-powered audio analysis for detecting distressing sounds (e.g., breaking glass, alarms)
-- **Offline AI Models**: 
-  - TFLite Flutter for on-device ML inference
-  - Whisper GGML for offline speech recognition
-
-### 📡 Connectivity & Communication
-- **Mesh Networking**: Connect with nearby users via Nearby Connections for offline communication
-- **Background SMS Support**: Send emergency SMS even without active internet
-- **Multi-Protocol Support**: Works over WiFi, cellular, and mesh networks
-- **Offline Functionality**: Core features work without internet connection
-
-### 🔐 Security & Privacy
-- **Firebase Authentication**: Secure user authentication
-- **Encrypted Storage**: Sensitive data encrypted with shared preferences
-- **Firebase Security Rules**: Firestore rules for data protection
-- **Minimal Data Collection**: Privacy-first design approach
-
-### 📱 Cross-Platform Support
-- **iOS**: Full support for Apple devices
-- **Android**: Optimized for Android 16+ (with SMS handling fixes)
-- **Web**: Responsive web interface for emergency coordination
-- **Desktop**: Windows, macOS, and Linux support
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend & Framework
-- **Flutter** (3.0+) - Cross-platform mobile framework
-- **Riverpod** (2.6.1) - State management
-- **Material Design** - UI/UX components
-
-### Backend & Services
-- **Firebase Core** - Backend infrastructure
-- **Cloud Firestore** - Real-time database
-- **Firebase Auth** - Authentication
-- **Firebase Storage** - File storage
-- **Firebase Cloud Messaging** - Push notifications
-
-### Sensors & Location
-- **Geolocator** (14.0.3) - GPS and location services
-- **Sensors Plus** (5.0.1) - Accelerometer, gyroscope, magnetometer
-- **Google Maps Flutter** (2.5.3) - Map integration
-
-### AI & ML
-- **Google Generative AI** (0.4.7) - Gemini API integration
-- **TFLite Flutter** (0.11.0) - On-device TensorFlow Lite models
-- **Whisper GGML Plus** (1.5.2) - Offline speech-to-text
-- **Speech to Text** (7.4.0) - Voice input
-
-### Communication & Networking
-- **Background SMS** (0.0.4) - SMS sending in background
-- **Nearby Connections** (4.2.1) - Mesh networking
-- **Connectivity Plus** (6.0.0) - Network status monitoring
-- **Fast Contacts** (6.0.0) - Contact access
-
-### Audio & Media
-- **Record** (5.0.4) - Audio recording
-- **Flutter Local Notifications** (22.3.0) - Local notifications
-
-### System & Storage
-- **Shared Preferences** (2.3.2) - Local storage
-- **Path Provider** (2.1.2) - File system access
-- **Flutter Background Service** (5.0.0) - Background task execution
-- **Permission Handler** (11.4.0) - Runtime permissions
-
----
-
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -226,6 +140,91 @@ Easy_help/
 - **GDPR Compliant**: Respects user privacy and data rights
 - **Open Source**: Code transparency for security audits
 - **Regular Updates**: Security patches and vulnerability fixes
+
+---
+
+## 📱 Features
+
+### 🚨 Emergency Response
+- **One-Tap Emergency Alert**: Instantly notify emergency contacts with real-time location
+- **Automated Emergency Contacts**: Pre-configured trusted contacts for rapid response
+- **Location Sharing**: Share live GPS coordinates with emergency services and trusted contacts
+- **Emergency Call Integration**: Direct integration with emergency services
+
+### 📍 Location & Mapping
+- **Real-Time GPS Tracking**: Continuous location tracking with high accuracy
+- **Google Maps Integration**: Interactive map visualization for location-based services
+- **Geofencing**: Define safe zones and receive alerts when entering/leaving boundaries
+- **Offline Maps Support**: Access maps even without internet connectivity
+
+### 🤖 AI & Smart Features
+- **Gemini AI Integration**: Leverages Google's Generative AI for intelligent analysis and recommendations
+- **Voice Commands**: Hands-free operation using speech-to-text technology
+- **Sound Detection**: YAMNet-powered audio analysis for detecting distressing sounds (e.g., breaking glass, alarms)
+- **Offline AI Models**: 
+  - TFLite Flutter for on-device ML inference
+  - Whisper GGML for offline speech recognition
+
+### 📡 Connectivity & Communication
+- **Mesh Networking**: Connect with nearby users via Nearby Connections for offline communication
+- **Background SMS Support**: Send emergency SMS even without active internet
+- **Multi-Protocol Support**: Works over WiFi, cellular, and mesh networks
+- **Offline Functionality**: Core features work without internet connection
+
+### 🔐 Security & Privacy
+- **Firebase Authentication**: Secure user authentication
+- **Encrypted Storage**: Sensitive data encrypted with shared preferences
+- **Firebase Security Rules**: Firestore rules for data protection
+- **Minimal Data Collection**: Privacy-first design approach
+
+### 📱 Cross-Platform Support
+- **iOS**: Full support for Apple devices
+- **Android**: Optimized for Android 16+ (with SMS handling fixes)
+- **Web**: Responsive web interface for emergency coordination
+- **Desktop**: Windows, macOS, and Linux support
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend & Framework
+- **Flutter** (3.0+) - Cross-platform mobile framework
+- **Riverpod** (2.6.1) - State management
+- **Material Design** - UI/UX components
+
+### Backend & Services
+- **Firebase Core** - Backend infrastructure
+- **Cloud Firestore** - Real-time database
+- **Firebase Auth** - Authentication
+- **Firebase Storage** - File storage
+- **Firebase Cloud Messaging** - Push notifications
+
+### Sensors & Location
+- **Geolocator** (14.0.3) - GPS and location services
+- **Sensors Plus** (5.0.1) - Accelerometer, gyroscope, magnetometer
+- **Google Maps Flutter** (2.5.3) - Map integration
+
+### AI & ML
+- **Google Generative AI** (0.4.7) - Gemini API integration
+- **TFLite Flutter** (0.11.0) - On-device TensorFlow Lite models
+- **Whisper GGML Plus** (1.5.2) - Offline speech-to-text
+- **Speech to Text** (7.4.0) - Voice input
+
+### Communication & Networking
+- **Background SMS** (0.0.4) - SMS sending in background
+- **Nearby Connections** (4.2.1) - Mesh networking
+- **Connectivity Plus** (6.0.0) - Network status monitoring
+- **Fast Contacts** (6.0.0) - Contact access
+
+### Audio & Media
+- **Record** (5.0.4) - Audio recording
+- **Flutter Local Notifications** (22.3.0) - Local notifications
+
+### System & Storage
+- **Shared Preferences** (2.3.2) - Local storage
+- **Path Provider** (2.1.2) - File system access
+- **Flutter Background Service** (5.0.0) - Background task execution
+- **Permission Handler** (11.4.0) - Runtime permissions
 
 ---
 
